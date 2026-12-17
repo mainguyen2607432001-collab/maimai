@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thương's Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="container flex-between">
+            <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 20 Đường Nguyễn Bảo Đức, Phường Trấn Biên, TP. Đồng Nai</span>
+            <span><i class="fa-regular fa-clock" aria-hidden="true"></i> Mở cửa: 9:00 - 20:00 hằng ngày</span>
+            <span><i class="fa-solid fa-phone" aria-hidden="true"></i> Hotline: 0383882607</span>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container flex-between">
+            <div class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-spa" aria-hidden="true"></i></div>
+                <div>
+                    <h1>THƯƠNG BÙI NAILS</h1>
+                    <span>NAIL STUDIO</span>
+                </div>
+            </div>
+            <nav class="nav-links">
+                <a href="#trang-chu">Trang chủ</a>
+                <a href="#gioi-thieu">Giới thiệu</a>
+                <a href="#mau-nails">Mẫu nails</a>
+                <a href="#bang-gia">Bảng giá</a>
+                <a href="#feedback">Feedback khách</a>
+                <a href="lienhe.html">Liên hệ</a>
+            </nav>
+            <a href="#dat-lich" class="btn-primary"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i> Đặt lịch ngay</a>
+        </div>
+    </header>
+
+    <section id="trang-chu" class="hero">
+        <div class="container hero-flex">
+            <div class="hero-left">
+                <span class="badge"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Tiệm nails xinh xắn cho bạn gái</span>
+                <h2>Mẫu Nails Xinh Cho Đôi Tay Thêm <span class="highlight">Cuốn Hút</span></h2>
+                <p>Chào mừng bạn đến với Thương Nails! Nơi tụi mình tự tay chăm chút từng nét vẽ, sơn gel chính hãng Hàn Quốc, móng đẹp tự nhiên và giá cực kỳ ưu đãi cho học sinh - sinh viên.</p>
+                <div class="hero-btns">
+                    <a href="#mau-nails" class="btn-primary">Xem mẫu nails</a>
+                    <a href="#feedback" class="btn-outline">Xem ảnh khách feedback</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <img src="nails09.jpg" alt="Mẫu nails đẹp" class="hero-img">
+                <div class="floating-review">
+                    <img src="customer.jpg" alt="Khách hàng">
+                    <div>
+                        <div class="stars" aria-label="5 sao"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                        <p class="quote">"Nails xinh, làm nhẹ tay lắm ạ!"</p>
+                        <span class="author">Mon Bé Xíu • IUH</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container stats-bar">
+            <div class="stat-item"><h3>120+</h3><p>Mẫu thiết kế</p></div>
+            <div class="stat-item"><h3>800+</h3><p>Khách đã làm</p></div>
+            <div class="stat-item"><h3>4.9 <span style="color:#f5b041;"><i class="fa-solid fa-star" aria-hidden="true"></i></span></h3><p>Đánh giá hài lòng</p></div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container features-flex">
+            <div class="feature-card">
+                <div class="f-icon"><i class="fa-solid fa-shield-alt" aria-hidden="true"></i></div>
+                <div><h4>Sơn gel chính hãng</h4><p>Bền 3 - 4 tuần, không hại móng</p></div>
+            </div>
+            <div class="feature-card">
+                <div class="f-icon"><i class="fa-solid fa-spray-can-sparkles" aria-hidden="true"></i></div>
+                <div><h4>Khử trùng dụng cụ</h4><p>Vệ sinh sạch sẽ trước mỗi khách</p></div>
+            </div>
+            <div class="feature-card">
+                <div class="f-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                <div><h4>Ưu đãi sinh viên</h4><p>Giảm 10% khi mang thẻ SV</p></div>
+            </div>
+            <div class="feature-card">
+                <div class="f-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+                <div><h4>Bảo hành 7 ngày</h4><p>Bong tróc đến sửa miễn phí</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gioi-thieu" class="about">
+        <div class="container about-flex">
+            <div class="about-left">
+                <img src="chirsmast.jpg" alt="Làm nails tại tiệm">
+                <div class="exp-badge"><h3>3+ Năm</h3><p>Kinh nghiệm làm nghề</p></div>
+            </div>
+            <div class="about-right">
+                <span class="sub-title">CÂU CHUYỆN CỦA TIỆM</span>
+                <h2>Thương Nails - Khởi Nguồn Từ Đam Mê Nghệ Thuật Vẽ Móng</h2>
+                <p class="desc">Tiệm tụi mình là không gian làm đẹp ấm cúng được mở ra bởi tình yêu với những chi tiết nhỏ. Tụi mình hiểu rằng một đôi bàn tay được dũa gọn gàng, phủ lớp sơn thạch ngọt ngào hay đính vài bông hoa nhỏ sẽ giúp bạn gái thêm rạng rỡ và tự tin mỗi ngày.</p>
+                <ul class="check-list">
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i> Lắng nghe và tư vấn dáng móng hợp nhất với khuôn tay của bạn.</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i> Sử dụng sơn thạch, sơn mắt mèo, phụ kiện charm cao cấp.</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i> Báo giá công khai trước khi làm, không phát sinh chi phí.</li>
+                </ul>
+                <div class="founder-quote">
+                    <p>“Một bộ móng đẹp chính là phụ kiện tinh tế nhất của mọi cô gái.”</p>
+                    <span>— Khánh Lệ (Founder Thương Nails)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mau-nails" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">BỘ SƯU TẬP</span>
+                <h2>Các Mẫu Nails Nổi Bật Tại Tiệm</h2>
+                <p>Nhấp vào danh mục hoặc tìm kiếm để chọn mẫu bạn ưng ý nhất nhé!</p>
+            </div>
+
+            <div class="filter-bar">
+                <div class="filter-tabs" id="filterTabs">
+                    <button class="tab-btn active" onclick="locDanhMuc('all', this)">Tất cả</button>
+                    <button class="tab-btn" onclick="locDanhMuc('french', this)">French cổ điển</button>
+                    <button class="tab-btn" onclick="locDanhMuc('thach', this)">Sơn thạch nhẹ nhàng</button>
+                    <button class="tab-btn" onclick="locDanhMuc('hoa', this)">Vẽ hoa & Đính charm</button>
+                    <button class="tab-btn" onclick="locDanhMuc('kimtuyen', this)">Kim tuyến lấp lánh</button>
+                </div>
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <input type="text" id="searchInput" placeholder="Gõ tên mẫu để tìm..." onkeyup="timKiemMau()">
+                </div>
+            </div>
+
+            <div class="nails-grid" id="nailsGrid">
+            
+                <div class="nail-card" data-category="french">
+                    <div class="card-img"><span class="tag">Bán chạy nhất</span><img src="nails01.jpg" alt="French Cổ Điển Sang Trọng"></div>
+                    <div class="card-body">
+                        <h3>French Cổ Điển Sang Trọng</h3>
+                        <p class="card-desc">Mẫu French móng dài tự nhiên, viền đầu móng trắng thanh lịch. Thích hợp đi học, đi làm...</p>
+                        <div class="price-row"><span class="price">250.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 45 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('French Cổ Điển Sang Trọng', '250.000 VNĐ', '45 phút', 'Mẫu French móng dài tự nhiên, viền đầu móng trắng thanh lịch kết hợp lớp sơn nền hồng nude tự nhiên.', 'images/nail1.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('French Cổ Điển Sang Trọng')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+         
+                <div class="nail-card" data-category="kimtuyen">
+                    <div class="card-img"><span class="tag">Hot Trend</span><img src="nails02.jpg" alt="Hồng Kim Tuyến Lấp Lánh"></div>
+                    <div class="card-body">
+                        <h3>Hồng Kim Tuyến Lấp Lánh</h3>
+                        <p class="card-desc">Sơn hồng thạch kết hợp rải kim tuyến lấp lánh và đính đá sáng. Bắt sáng cực tốt...</p>
+                        <div class="price-row"><span class="price">320.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 60 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('Hồng Kim Tuyến Lấp Lánh', '320.000 VNĐ', '60 phút', 'Sơn hồng thạch kết hợp rải kim tuyến lấp lánh và đính đá sáng, bắt sáng cực tốt dưới ánh đèn.', 'images/nail2.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('Hồng Kim Tuyến Lấp Lánh')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+          
+                <div class="nail-card" data-category="hoa">
+                    <div class="card-img"><span class="tag">Độc quyền</span><img src="nails03.jpg" alt="Hoa Nổi Đính Charm Dễ Thương"></div>
+                    <div class="card-body">
+                        <h3>Hoa Nổi Đính Charm Dễ Thương</h3>
+                        <p class="card-desc">Tạo hình cánh hoa nổi 3D tinh xảo kết hợp charm ngọc trai nhỏ trên ngón áp út...</p>
+                        <div class="price-row"><span class="price">380.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 75 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('Hoa Nổi Đính Charm Dễ Thương', '380.000 VNĐ', '75 phút', 'Tạo hình cánh hoa nổi 3D thủ công tinh xảo kết hợp charm ngọc trai nhỏ trên ngón áp út.', 'images/nail3.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('Hoa Nổi Đính Charm Dễ Thương')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nail-card" data-category="thach">
+                    <div class="card-img"><span class="tag">Cá tính</span><img src="nails04.jpg" alt="Ombre Xanh Hồng Nghệ Thuật"></div>
+                    <div class="card-body">
+                        <h3>Ombre Xanh Hồng Nghệ Thuật</h3>
+                        <p class="card-desc">Hiệu ứng tán màu chuyển tiếp giữa xanh ngọc và hồng pastel ngọt ngào, tạo cảm...</p>
+                        <div class="price-row"><span class="price">350.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 70 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('Ombre Xanh Hồng Nghệ Thuật', '350.000 VNĐ', '70 phút', 'Hiệu ứng tán màu chuyển tiếp mượt mà giữa xanh ngọc và hồng pastel ngọt ngào, siêu tôn da.', 'images/nail4.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('Ombre Xanh Hồng Nghệ Thuật')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+
+      
+                <div class="nail-card" data-category="thach">
+                    <div class="card-img"><span class="tag">Giá sinh viên</span><img src="nails05.jpg" alt="Sơn Thạch Hồng Pastel"></div>
+                    <div class="card-body">
+                        <h3>Sơn Thạch Hồng Pastel</h3>
+                        <p class="card-desc">Sơn thạch mỏng nhẹ trong trẻo, móng ngắn gọn gàng. Phù hợp bạn học sinh...</p>
+                        <div class="price-row"><span class="price">220.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 40 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('Sơn Thạch Hồng Pastel', '220.000 VNĐ', '40 phút', 'Lớp sơn thạch mỏng nhẹ trong trẻo, giữ độ tự nhiên cho móng ngắn gọn gàng.', 'images/nail5.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('Sơn Thạch Hồng Pastel')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nail-card" data-category="french">
+                    <div class="card-img"><span class="tag">Tiệc cưới</span><img src="nails06.jpg" alt="French Viền Vàng Quý Phái"></div>
+                    <div class="card-body">
+                        <h3>French Viền Vàng Quý Phái</h3>
+                        <p class="card-desc">Biến tấu của kiểu French với đường viền kim loại vàng gold sang trọng, đeo thêm...</p>
+                        <div class="price-row"><span class="price">300.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 55 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('French Viền Vàng Quý Phái', '300.000 VNĐ', '55 phút', 'Biến tấu hiện đại của kiểu French với đường viền tráng gương vàng gold mảnh mai sang trọng.', 'images/nail6.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('French Viền Vàng Quý Phái')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+
+   
+                <div class="nail-card" data-category="kimtuyen">
+                    <div class="card-img"><span class="tag">Dễ phối đồ</span><img src="nails07.jpg" alt="Glitter Nhũ Nhẹ Tự Nhiên"></div>
+                    <div class="card-body">
+                        <h3>Glitter Nhũ Nhẹ Tự Nhiên</h3>
+                        <p class="card-desc">Lớp nhũ hạt mịn vừa phải, không quá chói chang nhưng đủ làm đôi tay thêm phần...</p>
+                        <div class="price-row"><span class="price">280.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 50 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('Glitter Nhũ Nhẹ Tự Nhiên', '280.000 VNĐ', '50 phút', 'Lớp nhũ hạt siêu mịn tone champagne nhẹ nhàng, dễ phối với mọi trang phục hằng ngày.', 'images/nail7.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('Glitter Nhũ Nhẹ Tự Nhiên')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nail-card" data-category="thach">
+                    <div class="card-img"><span class="tag">Mới ra mắt</span><img src="nails08.jpg" alt="Hồng Cam Đào Ngọt Ngào"></div>
+                    <div class="card-body">
+                        <h3>Hồng Cam Đào Ngọt Ngào</h3>
+                        <p class="card-desc">Tone cam đào ngọt ngào mang lại cảm giác trẻ trung, tươi tắn. Giá mềm cho các...</p>
+                        <div class="price-row"><span class="price">180.000 VNĐ</span><span class="time"><i class="fa-regular fa-clock" aria-hidden="true"></i> 35 phút</span></div>
+                        <div class="card-actions">
+                            <button class="btn-detail" onclick="moChiTiet('Hồng Cam Đào Ngọt Ngào', '180.000 VNĐ', '35 phút', 'Sơn gel trơn tone cam đào ngọt ngào giúp đôi tay thêm trẻ trung và tươi tắn.', 'images/nail8.jpg')">Chi tiết</button>
+                            <button class="btn-book" onclick="chonMauDatLich('Hồng Cam Đào Ngọt Ngào')">Đặt mẫu này</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div> 
+        </div> 
+    </section> 
+    <section id="bang-gia" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">CHI PHÍ RÕ RÀNG</span>
+                <h2>Bảng Giá Dịch Vụ Tham Khảo</h2>
+                <p>Cam kết báo giá chính xác theo ảnh mẫu trước khi bắt đầu thực hiện.</p>
+            </div>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>STT</th><th>Tên Dịch Vụ</th><th>Mô Tả Chi Tiết</th><th>Thời Gian</th><th style="text-align:right;">Đơn Giá</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>01</td><td><strong>Sơn gel cơ bản</strong></td><td>Chăm sóc da, dũa phom móng và sơn 2 lớp gel màu cao cấp</td><td>30 phút</td><td class="price-cell">180.000 VNĐ</td></tr>
+                        <tr><td>02</td><td><strong>Sơn French sang chảnh</strong></td><td>Viền đầu móng trắng hoặc kim tuyến, phom bo tròn tự nhiên</td><td>45 phút</td><td class="price-cell">250.000 VNĐ</td></tr>
+                        <tr><td>03</td><td><strong>Sơn thạch Ombre</strong></td><td>Hiệu ứng tán màu chuyển sắc ngọt ngào, siêu tôn màu da</td><td>50 phút</td><td class="price-cell">280.000 VNĐ</td></tr>
+                        <tr><td>04</td><td><strong>Vẽ hoa nổi 3D & Đính đá</strong></td><td>Tạo hình hoa nổi thủ công, kết hợp đá swarovski và ngọc trai</td><td>60 - 75 phút</td><td class="price-cell">350.000 VNĐ</td></tr>
+                        <tr><td>05</td><td><strong>Nối móng đắp gel / móng úp</strong></td><td>Kéo dài độ dài móng chắc chắn, giữ được form suốt cả tháng</td><td>75 - 90 phút</td><td class="price-cell">400.000 VNĐ</td></tr>
+                        <tr><td>06</td><td><strong>Tháo sơn & Cắt da dưỡng</strong></td><td>Ủ tháo gel không hại móng thật + phủ tinh dầu dưỡng keratin</td><td>20 phút</td><td class="price-cell">80.000 VNĐ</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="pricing-note"><i class="fa-regular fa-lightbulb" aria-hidden="true"></i> Lưu ý: Bạn chỉ cần đưa ảnh mẫu bạn thích, tiệm sẽ tư vấn và báo giá trọn gói không phát sinh.</p>
+        </div>
+    </section>
+
+    <section id="feedback" class="feedback">
+        <div class="container">
+            <div class="section-header light">
+                <span class="sub-title">KHÁCH HÀNG YÊU THÍCH</span>
+                <h2>Hình Khách Feedback Thật</h2>
+                <p>Cảm ơn những tấm hình xinh đẹp và những lời động viên từ khách yêu!</p>
+            </div>
+            <div class="feedback-slider">
+                <button class="slide-arrow prev" onclick="chuyenFeedback(-1)" aria-label="Đánh giá trước"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+                <div class="feedback-window">
+                    <div class="feedback-track">
+                        <div class="feedback-card">
+                            <img id="fbImg" src="snowman.jpg" alt="Khách feedback">
+                            <div class="fb-text">
+                                <div class="stars" aria-label="5 sao"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p id="fbQuote" class="fb-quote">"Mình làm bộ nail Noel này đi chụp ảnh Giáng Sinh, ai cũng khen tay nhìn thon dài và sáng hẳn. Chị chủ vẽ người tuyết với đính nơ siêu kỹ, gần 1 tháng rồi vẫn bóng loáng không tróc chút nào!"</p>
+                                <h4 id="fbName">Nguyệt Ánh</h4>
+                                <span id="fbSub">Mẫu: Bạch Tuyết Giáng Sinh (White Christmas)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slide-arrow next" onclick="chuyenFeedback(1)" aria-label="Đánh giá tiếp theo"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="dat-lich" class="booking">
+        <div class="container booking-flex">
+            <div class="booking-form-box">
+                <span class="sub-title">ĐẶT LỊCH NHANH</span>
+                <h2>Giữ Lịch Làm Nails Cùng Tiệm</h2>
+                <p class="desc">Bạn vui lòng điền thông tin bên dưới, tụi mình sẽ liên hệ xác nhận trong vòng 15 phút.</p>
+                <form id="bookingForm" onsubmit="xuLyDatLich(event)">
+                    <div class="form-group">
+                        <label>Họ và tên khách hàng *</label>
+                        <input type="text" id="khachTen" placeholder="Ví dụ: Nguyễn Thị Tèo" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email của bạn *</label>
+                        <input type="email" id="khachEmail" placeholder="Ví dụ: teothi@gmail.com" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Số điện thoại *</label>
+                            <input type="tel" id="khachSdt" placeholder="Ví dụ: 0123456789" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Mẫu nails mong muốn *</label>
+                            <select id="chonMauSelect" required>
+                                <option value="">-- Vui lòng chọn mẫu --</option>
+                                <option value="French Cổ Điển Sang Trọng">French Cổ Điển Sang Trọng</option>
+                                <option value="Hồng Kim Tuyến Lấp Lánh">Hồng Kim Tuyến Lấp Lánh</option>
+                                <option value="Hoa Nổi Đính Charm Dễ Thương">Hoa Nổi Đính Charm Dễ Thương</option>
+                                <option value="Ombre Xanh Hồng Nghệ Thuật">Ombre Xanh Hồng Nghệ Thuật</option>
+                                <option value="Sơn Thạch Hồng Pastel">Sơn Thạch Hồng Pastel</option>
+                                <option value="French Viền Vàng Quý Phái">French Viền Vàng Quý Phái</option>
+                                <option value="Glitter Nhũ Nhẹ Tự Nhiên">Glitter Nhũ Nhẹ Tự Nhiên</option>
+                                <option value="Hồng Cam Đào Ngọt Ngào">Hồng Cam Đào Ngọt Ngào</option>
+                                <option value="Bạch Tuyết Giáng Sinh">Bạch Tuyết Giáng Sinh</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Ngày làm móng *</label>
+                            <input type="date" id="ngayLam" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Khung giờ hẹn</label>
+                            <select id="gioHen">
+                                <option>09:30 Sáng</option>
+                                <option selected>10:30 Sáng</option>
+                                <option>14:00 Chiều</option>
+                                <option>16:30 Chiều</option>
+                                <option>18:30 Tối</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Ghi chú thêm</label>
+                         <textarea id="ghiChu" rows="3" placeholder="Ví dụ: Da móng mình hơi mỏng, muốn móng ngắn vừa phải..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Xác Nhận Đặt Lịch</button>
+                </form>
+            </div>
+
+            <div class="booking-info-box">
+                <h3>Thông Tin Tiệm THƯƠNG's BEAUTY</h3>
+                <p class="info-intro">Ghé tiệm để được tư vấn bộ nails xinh xắn nhất dành riêng cho bạn:</p>
+                <div class="info-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><div><strong>Địa chỉ:</strong><p>20 đường Nguyễn Bảo Đức, Phường Trấn Biên, TP. Đồng Nai</p></div></div>
+                <div class="info-item"><i class="fa-solid fa-phone" aria-hidden="true"></i><div><strong>Điện thoại:</strong><p>0383882607 (Zalo / Hotline)</p></div></div>
+                <div class="info-item"><i class="fa-regular fa-clock" aria-hidden="true"></i><div><strong>Thời gian làm việc:</strong><p>09:00 - 21:00 (Thứ 2 đến Chủ Nhật)</p></div></div>
+                <div class="info-item"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i><div><strong>Mạng xã hội:</strong><p><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram: buithihoaithuong281100 | <i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook: Thương Bùi (Thun)</p></div></div>
+                <div class="student-promo">
+                    <strong><i class="fa-solid fa-gift" aria-hidden="true"></i> ƯU ĐÃI ĐẶC BIỆT CHO SINH VIÊN</strong>
+                    <p>Giảm ngay 10% tổng hoá đơn khi đưa thẻ sinh viên hợp lệ lúc thanh toán!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-flex">
+            <div class="footer-col">
+                <h3>THƯƠNG'S BEAUTY</h3>
+                <span class="sub">NAIL STUDIO</span>
+                <p>Trang web giới thiệu các mẫu móng tay nghệ thuật, dịch vụ chăm sóc móng chuyên nghiệp và hình ảnh khách hàng feedback.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Liên Kết Nhanh</h4>
+                <ul>
+                    <li><a href="#trang-chu">Trang chủ</a></li>
+                    <li><a href="#gioi-thieu">Giới thiệu</a></li>
+                    <li><a href="#mau-nails">Bộ sưu tập mẫu</a></li>
+                    <li><a href="#bang-gia">Bảng giá niêm yết</a></li>
+                    <li><a href="#feedback">Khách hàng feedback</a></li>
+                    <li><a href="lienhe.html">Liên hệ tôi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Bài Tập Lập Trình Web</h4>
+                <p><strong>Đề tài:</strong> Thiết kế website giới thiệu mẫu nails</p>
+                <p><strong>Đối tượng:</strong> Sinh viên năm 2 ngành CNTT</p>
+                <p><strong>Công nghệ:</strong> HTML5 Semantic, CSS3 Responsive, JavaScript DOM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Thương Bùi Nails Studio. Thiết kế bởi Nguyễn Thị Như Mai.</p>
+        </div>
+    </footer>
+
+    <a href="#trang-chu" class="scroll-top" aria-label="Lên đầu trang"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+
+    <div id="detailModal" class="modal" onclick="dongChiTiet(event)">
+        <div class="modal-content">
+            <span class="close-btn" onclick="document.getElementById('detailModal').style.display='none'">×</span>
+            <img id="modalImg" src="" alt="Chi tiết mẫu">
+            <div class="modal-info">
+                <h3 id="modalTitle">Tên mẫu</h3>
+                <p class="modal-meta"><span id="modalPrice" class="price"></span> • <span><i class="fa-regular fa-clock" aria-hidden="true"></i> <span id="modalTime"></span></span></p>
+                <p id="modalDesc"></p>
+
+    <script>
+
+        function locDanhMuc(category, btn) {
+
+            let cacNut = document.querySelectorAll('.tab-btn');
+            cacNut.forEach(function(item) {
+                item.classList.remove('active');
+            });
+            btn.classList.add('active');
+
+            let danhSachMau = document.querySelectorAll('.nail-card');
+            danhSachMau.forEach(function(card) {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+ 
+        function timKiemMau() {
+            let tuKhoa = document.getElementById('searchInput').value.toLowerCase();
+            let danhSachMau = document.querySelectorAll('.nail-card');
+
+            danhSachMau.forEach(function(card) {
+                let tenMau = card.querySelector('h3').innerText.toLowerCase();
+                if (tenMau.includes(tuKhoa)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        let mauDangChon = "";
+        function moChiTiet(ten, gia, thoiGian, moTa, linkAnh) {
+            mauDangChon = ten;
+            document.getElementById('modalTitle').innerText = ten;
+            document.getElementById('modalPrice').innerText = gia;
+            document.getElementById('modalTime').innerText = thoiGian;
+            document.getElementById('modalDesc').innerText = moTa;
+            document.getElementById('modalImg').src = linkAnh;
+            document.getElementById('detailModal').style.display = 'flex';
+        }
+
+        function dongChiTiet(event) {
+            if (event.target.id === 'detailModal') {
+                document.getElementById('detailModal').style.display = 'none';
+            }
+        }
+
+   
+        function datTuPopup() {
+            document.getElementById('detailModal').style.display = 'none';
+            chonMauDatLich(mauDangChon);
+        }
+
+        function chonMauDatLich(tenMau) {
+            document.getElementById('chonMauSelect').value = tenMau;
+            document.getElementById('dat-lich').scrollIntoView({ behavior: 'smooth' });
+        }
+      
+        const dsFeedback = [
+            {
+                img: "snowman.jpg",
+                quote: '"Mình làm bộ nail Noel này đi chụp ảnh Giáng Sinh, ai cũng khen tay nhìn thon dài và sáng hẳn. Chị chủ vẽ người tuyết với đính nơ siêu kỹ, gần 1 tháng rồi vẫn bóng loáng không tróc chút nào!"',
+                name: "Nguyệt Ánh",
+                sub: "Mẫu: Bạch Tuyết Giáng Sinh (White Christmas)"
+            },
+            {
+                img: "nails04.jpg",
+                quote: '"Mình làm bộ French này đi chụp kỷ yếu, ai cũng khen tay nhìn thon dài và sang hẳn. Chị chủ làm siêu kỹ, gần 1 tháng rồi vẫn bóng loáng không mẻ góc nào!"',
+                name: "Minh Anh",
+                sub: "Mẫu: French Cổ Điển Sang Trọng • Sinh viên năm cuối ĐH Kinh Tế"
+            },
+            {
+                img: "nails05.jpg",
+                quote: '"Tiệm xinh xắn, thơm mùi tinh dầu dễ chịu lắm. Mình mang thẻ sinh viên được giảm 10% tính ra bộ sơn thạch đính charm chưa tới 300k luôn ạ!"',
+                name: "Thảo Vy",
+                sub: "Mẫu: Hoa Nổi Đính Charm Dễ Thương • Sinh viên ĐH Sài Gòn"
+            },
+            {
+                img: "nails06.jpg",
+                quote: '"Chị thợ tư vấn phom móng rất có tâm, móng mình hơi ngắn nhưng dũa lên nhìn vẫn thon gọn. Chắc chắn sẽ quay lại ủng hộ tiệm dài dài."',
+                name: "Khánh Huyền",
+                sub: "Mẫu: Ombre Xanh Hồng Nghệ Thuật • Nhân viên văn phòng"
+            }
+        ];
+
+        let viTriHienTai = 0;
+        let feedbackDangChuyen = false;
+        let feedbackTimer = null;
+        let feedbackDangHover = false;
+        let feedbackDangFocus = false;
+        const feedbackSlider = document.querySelector('.feedback-slider');
+
+        function datLichFeedbackTiepTheo() {
+            clearTimeout(feedbackTimer);
+            feedbackTimer = null;
+            if (feedbackDangHover || feedbackDangFocus || document.hidden) {
+                return;
+            }
+
+            feedbackTimer = setTimeout(() => {
+                feedbackTimer = null;
+                chuyenFeedback(1);
+            }, 5000);
+        }
+
+        async function chuyenFeedback(huong) {
+            if (feedbackDangChuyen) {
+                return;
+            }
+            clearTimeout(feedbackTimer);
+            feedbackTimer = null;
+            feedbackDangChuyen = true;
+
+            const feedbackWindow = document.querySelector('.feedback-window');
+            const feedbackTrack = document.querySelector('.feedback-track');
+            const feedbackCard = feedbackTrack.querySelector('.feedback-card');
+            const feedbackMoi = feedbackCard.cloneNode(true);
+            feedbackMoi.querySelectorAll('[id]').forEach(element => element.removeAttribute('id'));
+
+            const viTriMoi = (viTriHienTai + huong + dsFeedback.length) % dsFeedback.length;
+            const feedback = dsFeedback[viTriMoi];
+            feedbackMoi.querySelector('img').src = feedback.img;
+            feedbackMoi.querySelector('.fb-quote').innerText = feedback.quote;
+            feedbackMoi.querySelector('.fb-text h4').innerText = feedback.name;
+            feedbackMoi.querySelector('.fb-text span').innerText = feedback.sub;
+
+            const chieuCaoBanDau = feedbackWindow.offsetHeight;
+            feedbackWindow.style.height = `${chieuCaoBanDau}px`;
+            if (huong > 0) {
+                feedbackTrack.append(feedbackMoi);
+            } else {
+                feedbackTrack.prepend(feedbackMoi);
+                feedbackTrack.style.transform = 'translateX(-50%)';
+                feedbackTrack.offsetWidth;
+            }
+
+            const animationOptions = {
+                duration: 360,
+                easing: 'cubic-bezier(0.4, 0, 0.2, 1)',
+                fill: 'forwards'
+            };
+            const animationTruot = feedbackTrack.animate(
+                [
+                    { transform: huong > 0 ? 'translateX(0)' : 'translateX(-50%)' },
+                    { transform: `translateX(${huong > 0 ? '-50%' : '0'})` }
+                ],
+                animationOptions
+            );
+            const animationChieuCao = feedbackWindow.animate(
+                [
+                    { height: `${chieuCaoBanDau}px` },
+                    { height: `${feedbackMoi.offsetHeight}px` }
+                ],
+                animationOptions
+            );
+
+            await Promise.all([animationTruot.finished, animationChieuCao.finished]);
+
+            feedbackCard.remove();
+            feedbackMoi.querySelector('img').id = 'fbImg';
+            feedbackMoi.querySelector('.fb-quote').id = 'fbQuote';
+            feedbackMoi.querySelector('.fb-text h4').id = 'fbName';
+            feedbackMoi.querySelector('.fb-text span').id = 'fbSub';
+            viTriHienTai = viTriMoi;
+
+            animationTruot.cancel();
+            animationChieuCao.cancel();
+            feedbackTrack.style.removeProperty('transform');
+            feedbackWindow.style.removeProperty('height');
+            feedbackDangChuyen = false;
+            datLichFeedbackTiepTheo();
+        }
+
+        feedbackSlider.addEventListener('mouseenter', () => {
+            feedbackDangHover = true;
+            datLichFeedbackTiepTheo();
+        });
+        feedbackSlider.addEventListener('mouseleave', () => {
+            feedbackDangHover = false;
+            datLichFeedbackTiepTheo();
+        });
+        feedbackSlider.addEventListener('focusin', () => {
+            feedbackDangFocus = true;
+            datLichFeedbackTiepTheo();
+        });
+        feedbackSlider.addEventListener('focusout', event => {
+            if (!feedbackSlider.contains(event.relatedTarget)) {
+                feedbackDangFocus = false;
+                datLichFeedbackTiepTheo();
+            }
+        });
+        document.addEventListener('visibilitychange', datLichFeedbackTiepTheo);
+        datLichFeedbackTiepTheo();
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="email.js"></script>
+</body>
+</html>

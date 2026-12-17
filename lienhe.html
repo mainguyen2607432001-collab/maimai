@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV cá nhân">
+    <title>CV | Nguyễn Thị Như Mai</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="lienhe.css">
+</head>
+<body>
+    <nav class="page-nav" aria-label="Điều hướng">
+        <a href="index.html">← Về trang chủ</a>
+    </nav>
+
+    <main class="cv-layout">
+        <section class="profile" aria-labelledby="profile-name">
+            <p class="eyebrow">Kết nối / CV cá nhân</p>
+            <h1 id="profile-name">Xin chào,<br>mình là <span>Như Mai.</span></h1>
+            <p class="role">Sinh viên Công nghệ thông tin · Ứng dụng phần mềm</p>
+            <p class="summary">Mình đang theo học ngành Ứng dụng phần mềm, yêu thích xây dựng website và tìm hiểu cách công nghệ giải quyết những nhu cầu thực tế. Mình luôn sẵn sàng học hỏi, rèn luyện kỹ năng và tham gia các dự án mới.</p>
+
+            <div class="profile-details">
+                <div class="contact-card photo-card">
+                    <img class="profile-photo" src="avt.jpg" alt="Ảnh chân dung Nguyễn Thị Như Mai">
+                    <div>
+                        <span class="contact-label">Ảnh đại diện</span>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <span class="badge" aria-hidden="true">01</span>
+                    <div>
+                        <span class="contact-label">Họ và tên</span>
+                        <strong>Nguyễn Thị Như Mai</strong>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <span class="badge" aria-hidden="true">DOB</span>
+                    <div>
+                        <span class="contact-label">Ngày sinh</span>
+                        <strong>26/07/2001</strong>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <span class="badge" aria-hidden="true">TEL</span>
+                    <div>
+                        <span class="contact-label">Số điện thoại</span>
+                        <a href="tel:0383882607">0383882607</a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <span class="badge" aria-hidden="true">@</span>
+                    <div>
+                        <span class="contact-label">Email</span>
+                        <a href="mailto:mainguyen266711@gmail.com">mainguyen266711@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <span class="badge" aria-hidden="true">LOC</span>
+                    <div>
+                        <span class="contact-label">Khu vực</span>
+                        <strong>Phường Trấn Biên, TP. Đồng Nai</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="resume-card" aria-label="Thông tin hồ sơ">
+            <header class="resume-heading">
+                <h2>Hồ sơ của mình</h2>
+                <span>CURRICULUM VITAE</span>
+            </header>
+
+            <section class="resume-section" aria-labelledby="experience-title">
+                <h3 id="experience-title">Dự án học tập</h3>
+                <article class="resume-entry">
+                    <strong>Website giới thiệu mẫu nails</strong>
+                    <span class="meta">Bài tập môn Lập trình Web · Đang thực hiện</span>
+                    <p>Thiết kế website giới thiệu bộ sưu tập mẫu nails, dịch vụ và bảng giá. Sử dụng HTML5 semantic, CSS responsive và JavaScript DOM.</p>
+                </article>
+            </section>
+
+            <section class="resume-section" aria-labelledby="education-title">
+                <h3 id="education-title">Học vấn</h3>
+                <article class="resume-entry">
+                    <strong>Trường Cao đẳng Kỹ thuật - Công nghệ Đồng Nai</strong>
+                    <span class="meta">Công nghệ thông tin · Ứng dụng phần mềm</span>
+                    <p>Đang theo học.</p>
+                </article>
+            </section>
+
+            <section class="resume-section" aria-labelledby="skills-title">
+                <h3 id="skills-title">Kỹ năng</h3>
+                <div class="skills">
+                    <span>HTML5</span>
+                    <span>CSS3 Responsive</span>
+                    <span>JavaScript DOM</span>
+                    <span>Thiết kế giao diện web</span>
+                </div>
+            </section>
+
+            <section class="message-section" aria-labelledby="message-title">
+                <header class="message-heading">
+                    <h3 id="message-title">Gửi mình một lời nhắn</h3>
+                    <span>CONTACT</span>
+                </header>
+                <form id="cvContactForm" class="message-form" onsubmit="xuLyGuiYeuCau(event)">
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="sender-name">Họ và tên</label>
+                            <input id="sender-name" name="Ho va ten" type="text" placeholder="Your name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="sender-email">Email của bạn</label>
+                            <input id="sender-email" name="Email" type="email" placeholder="your-email@gmail.com" required>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <label for="message-subject">Tiêu đề</label>
+                        <input id="message-subject" name="Tieu de" type="text" placeholder="Bạn muốn trao đổi về điều gì?" required>
+                    </div>
+                    <div class="form-field">  
+                        <label for="message-content">Nội dung</label>
+                        <textarea id="message-content" name="Noi dung" rows="4" placeholder="Viết lời nhắn của bạn..." required></textarea>
+                    </div>
+                    <button class="send-button" type="submit">Gửi tin nhắn <span aria-hidden="true">↗</span></button>
+                    <p class="form-note" role="status" aria-live="polite">Lời nhắn sẽ được gửi tới email sau khi cấu hình template liên hệ riêng.</p>
+                </form>
+            </section>
+        </aside>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="email.js"></script>
+</body>
+</html>
